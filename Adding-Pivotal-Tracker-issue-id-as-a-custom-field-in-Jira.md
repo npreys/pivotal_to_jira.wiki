@@ -9,4 +9,4 @@ One proposed solution to this issue is to add custom filed in Jira and populate 
 1. As a Jira admin and create custom field (we will name it Pivotal ID but you can call it whatever you like).
 2. Next we need to find custom field id for our newly created field. To do that we call Jira REST API (you can use your browser)  Example: http://MyJiraUrl.com/rest/api/latest/search?jql=project=%22MyProjectId%22 
 3. Within same payload search for hidden custom field which has Pivotal ID mapping populated during import.
-4. Next we need to populate our config.ini file. A template of this config file can be found here 
+4. Next we need to populate our configuration ini file. A template of this config file can be found here: [pivotal_jira.ini](https://github.com/npreys/pivotal_to_jira/blob/master/pivotal_jira.ini) Within JIRA section of this file provide, Jira URL, project name, newly create custom field id and hidden custom field id. Under DEFAULT section you need to provide directory where log file will be written. 
